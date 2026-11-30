@@ -1,16 +1,18 @@
 # Motorsport Job Dashboard
 
-Current matches: **16**
+Current matches: **14**
 
 Tap any role below to open the employer's application page.
 
 ## All Current Matches
 
+### Aston Martin F1 Team
+
+- [Financial Operations Project Manager - 12 Month FTC](https://astonmartinf1.pinpointhq.com/en/postings/6f9578f4-7883-47b1-ae4f-b2cca97cac4b) — Silverstone
 ### Atlassian Williams F1 Team
 
 - [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
 - [Finance Business Partner - Technical](https://careers.williamsf1.com/job/finance-business-partner-technical-in-grove-wantage-jid-764) — Grove, Wantage, UK
-- [Procurement Business Partner](https://careers.williamsf1.com/job/procurement-business-partner-in-grove-wantage-jid-729) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
 - [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
@@ -28,13 +30,9 @@ Tap any role below to open the employer's application page.
 - [Social Media & KOL Strategy Manager](https://jobs.ferrari.com/job/Englewood-Cliffs-Social-Media-&-KOL-Strategy-Manager-New/1368678355/)
 ### Ford Racing
 
-- [Ford Racing Partnerships Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74077) — Allen Park, MI, United States
 - [Internal Control Analyst](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72222) — Dunton, Essex, United Kingdom
 - [Senior Internal Control Analyst](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72221) — Dunton, Essex, United Kingdom
 ### GM Performance Power Units
 
 - [Financial Regulations Analyst](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1175) — Concord, NC, US
 - [Procurement Buyer Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1349) — Concord, NC, US
-### Haas F1 Team
-
-- [Junior Finance Business Partner](https://haasf1team.bamboohr.com/careers/942) — Banbury, Oxfordshire
