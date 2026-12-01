@@ -1,8 +1,12 @@
 # Motorsport Job Dashboard
 
-Current matches: **14**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Mercedes-AMG PETRONAS Formula One Team** — [Commercial Strategy Industrial Placement](https://www.mercedesamgf1.com/careers/vacancies/899)
 
 ## All Current Matches
 
@@ -36,3 +40,6 @@ Tap any role below to open the employer's application page.
 
 - [Financial Regulations Analyst](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1175) — Concord, NC, US
 - [Procurement Buyer Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1349) — Concord, NC, US
+### Mercedes-AMG PETRONAS Formula One Team
+
+- [Commercial Strategy Industrial Placement](https://www.mercedesamgf1.com/careers/vacancies/899)
