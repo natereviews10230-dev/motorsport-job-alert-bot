@@ -1,12 +1,8 @@
 # Motorsport Job Dashboard
 
-Current matches: **15**
+Current matches: **13**
 
 Tap any role below to open the employer's application page.
-
-## New This Run
-
-- **Mercedes-AMG PETRONAS Formula One Team** — [Commercial Strategy Industrial Placement](https://www.mercedesamgf1.com/careers/vacancies/899)
 
 ## All Current Matches
 
@@ -16,7 +12,6 @@ Tap any role below to open the employer's application page.
 ### Atlassian Williams F1 Team
 
 - [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
-- [Finance Business Partner - Technical](https://careers.williamsf1.com/job/finance-business-partner-technical-in-grove-wantage-jid-764) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
 - [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
@@ -29,7 +24,6 @@ Tap any role below to open the employer's application page.
 - [Indirect Procurement Manager](https://apply.workable.com/j/A3C9471B48) — Silverstone
 ### Ferrari
 
-- [Accounting Internship (Maranello)](https://jobs.ferrari.com/job/Maranello-Accounting-Internship-%28Maranello%29/1376780055/)
 - [Purchasing Legal Counsel (Maranello)](https://jobs.ferrari.com/job/Maranello-Purchasing-Legal-Counsel-%28Maranello%29/1376014955/)
 - [Social Media & KOL Strategy Manager](https://jobs.ferrari.com/job/Englewood-Cliffs-Social-Media-&-KOL-Strategy-Manager-New/1368678355/)
 ### Ford Racing
