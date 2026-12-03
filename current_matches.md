@@ -1,8 +1,13 @@
 # Motorsport Job Dashboard
 
-Current matches: **13**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Audi Revolut F1 Team** — [Car Cost Controller](https://audif1.jobs.personio.com/job/2919350?display=en) — Hinwil Switzerland
+- **Cadillac Formula 1 Team** — [Financial Regulations Analyst](https://apply.workable.com/j/A418BD882D) — Silverstone
 
 ## All Current Matches
 
@@ -18,9 +23,11 @@ Tap any role below to open the employer's application page.
 - [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
 ### Audi Revolut F1 Team
 
+- [Car Cost Controller](https://audif1.jobs.personio.com/job/2919350?display=en) — Hinwil Switzerland
 - [Controller Supply Chain](https://audif1.jobs.personio.com/job/2654568?display=en) — Hinwil Switzerland
 ### Cadillac Formula 1 Team
 
+- [Financial Regulations Analyst](https://apply.workable.com/j/A418BD882D) — Silverstone
 - [Indirect Procurement Manager](https://apply.workable.com/j/A3C9471B48) — Silverstone
 ### Ferrari
 
