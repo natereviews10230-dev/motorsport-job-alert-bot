@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **18**
+Current matches: **17**
 
 Tap any role below to open the employer's application page.
 
@@ -30,7 +30,6 @@ Tap any role below to open the employer's application page.
 - [Indirect Procurement Manager](https://apply.workable.com/j/A3C9471B48) — Silverstone
 ### Ferrari
 
-- [Purchasing Legal Counsel (Maranello)](https://jobs.ferrari.com/job/Maranello-Purchasing-Legal-Counsel-%28Maranello%29/1376014955/)
 - [Social Media & KOL Strategy Manager](https://jobs.ferrari.com/job/Englewood-Cliffs-Social-Media-&-KOL-Strategy-Manager-New/1368678355/)
 ### Ford Racing
 
