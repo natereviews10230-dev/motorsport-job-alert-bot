@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **17**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
 
@@ -9,15 +9,11 @@ Tap any role below to open the employer's application page.
 ### Andretti Global
 
 - [Sr. Accounting Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=0cd8d571-b188-4747-961c-0d6e1ee17b28&lang=en_US&selectedMenuKey=CareerCenter&type=JS)
-### Aston Martin F1 Team
-
-- [Financial Operations Project Manager - 12 Month FTC](https://astonmartinf1.pinpointhq.com/en/postings/6f9578f4-7883-47b1-ae4f-b2cca97cac4b) — Silverstone
 ### Atlassian Williams F1 Team
 
 - [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
-- [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
 - [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
 ### Audi Revolut F1 Team
 
