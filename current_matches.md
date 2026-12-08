@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **15**
+Current matches: **14**
 
 Tap any role below to open the employer's application page.
 
@@ -9,9 +9,6 @@ Tap any role below to open the employer's application page.
 ### Andretti Global
 
 - [Sr. Accounting Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=0cd8d571-b188-4747-961c-0d6e1ee17b28&lang=en_US&selectedMenuKey=CareerCenter&type=JS)
-### Atlassian Williams F1 Team
-
-- [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
 - [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
