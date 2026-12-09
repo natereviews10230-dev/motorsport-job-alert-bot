@@ -1,18 +1,17 @@
 # Motorsport Job Dashboard
 
-Current matches: **14**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
-
-## New This Run
-
-- **Stellantis** — [IAM Business Analyst - B2B, Stellantis Job #2023351, Auburn Hills, MI](https://careers.stellantis.com/job/24299848/iam-business-analyst-b2b/) — Auburn Hills, MI, US
 
 ## All Current Matches
 
 ### Andretti Global
 
 - [Sr. Accounting Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=0cd8d571-b188-4747-961c-0d6e1ee17b28&lang=en_US&selectedMenuKey=CareerCenter&type=JS)
+### Atlassian Williams F1 Team
+
+- [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
 - [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
