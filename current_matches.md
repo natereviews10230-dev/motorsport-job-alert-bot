@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **15**
+Current matches: **14**
 
 Tap any role below to open the employer's application page.
 
@@ -36,6 +36,3 @@ Tap any role below to open the employer's application page.
 
 - [Financial Regulations Analyst](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1175) — Concord, NC, US
 - [Procurement Buyer Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1349) — Concord, NC, US
-### Stellantis
-
-- [IAM Business Analyst - B2B, Stellantis Job #2023351, Auburn Hills, MI](https://careers.stellantis.com/job/24299848/iam-business-analyst-b2b/) — Auburn Hills, MI, US
