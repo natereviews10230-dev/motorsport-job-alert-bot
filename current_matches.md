@@ -1,8 +1,14 @@
 # Motorsport Job Dashboard
 
-Current matches: **14**
+Current matches: **17**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Cadillac Formula 1 Team** — [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
+- **Stellantis** — [Senior IAM Business Analyst - B2B, Stellantis Job #2023351, Auburn Hills, MI](https://careers.stellantis.com/job/24299848/senior-iam-business-analyst-b2b/) — Auburn Hills, MI, US
+- **Stellantis** — [Senior IAM Business Analyst - B2E, Stellantis Job #2023353, Auburn Hills, MI](https://careers.stellantis.com/job/24305767/senior-iam-business-analyst-b2e/) — Auburn Hills, MI, US
 
 ## All Current Matches
 
@@ -22,6 +28,7 @@ Tap any role below to open the employer's application page.
 - [Project Buyer](https://audif1.jobs.personio.com/job/2920600?display=en) — Hinwil Switzerland
 ### Cadillac Formula 1 Team
 
+- [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
 - [Financial Regulations Analyst](https://apply.workable.com/j/A418BD882D) — Silverstone
 - [Indirect Procurement Manager](https://apply.workable.com/j/A3C9471B48) — Silverstone
 ### Ferrari
@@ -36,3 +43,7 @@ Tap any role below to open the employer's application page.
 
 - [Financial Regulations Analyst](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1175) — Concord, NC, US
 - [Procurement Buyer Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1349) — Concord, NC, US
+### Stellantis
+
+- [Senior IAM Business Analyst - B2B, Stellantis Job #2023351, Auburn Hills, MI](https://careers.stellantis.com/job/24299848/senior-iam-business-analyst-b2b/) — Auburn Hills, MI, US
+- [Senior IAM Business Analyst - B2E, Stellantis Job #2023353, Auburn Hills, MI](https://careers.stellantis.com/job/24305767/senior-iam-business-analyst-b2e/) — Auburn Hills, MI, US
