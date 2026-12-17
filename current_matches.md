@@ -1,14 +1,23 @@
 # Motorsport Job Dashboard
 
-Current matches: **12**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Aston Martin F1 Team** — [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
+- **Audi Formula Racing GmbH** — [Praktikum Steuerung Technische Entwicklung | Intern Steering Technical Development Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2904117)
+- **Cadillac Formula 1 Team** — [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
 
 ## All Current Matches
 
 ### Andretti Global
 
 - [Sr. Accounting Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=0cd8d571-b188-4747-961c-0d6e1ee17b28&lang=en_US&selectedMenuKey=CareerCenter&type=JS)
+### Aston Martin F1 Team
+
+- [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
 ### Atlassian Williams F1 Team
 
 - [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
@@ -16,12 +25,14 @@ Tap any role below to open the employer's application page.
 
 - [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
 - [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
+- [Praktikum Steuerung Technische Entwicklung | Intern Steering Technical Development Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2904117)
 ### Audi Revolut F1 Team
 
 - [Car Cost Controller](https://audif1.jobs.personio.com/job/2919350?display=en) — Hinwil Switzerland
 - [Project Buyer](https://audif1.jobs.personio.com/job/2920600?display=en) — Hinwil Switzerland
 ### Cadillac Formula 1 Team
 
+- [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
 - [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
 ### Ford Racing
 
