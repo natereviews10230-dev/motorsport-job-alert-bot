@@ -4,10 +4,6 @@ Current matches: **16**
 
 Tap any role below to open the employer's application page.
 
-## New This Run
-
-- **Haas F1 Team** — [Indirect Buyer](https://haasf1team.bamboohr.com/careers/956) — Banbury, Oxfordshire
-
 ## All Current Matches
 
 ### Andretti Global
