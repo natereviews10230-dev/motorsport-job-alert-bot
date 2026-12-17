@@ -1,14 +1,12 @@
 # Motorsport Job Dashboard
 
-Current matches: **15**
+Current matches: **16**
 
 Tap any role below to open the employer's application page.
 
 ## New This Run
 
-- **Aston Martin F1 Team** — [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
-- **Audi Formula Racing GmbH** — [Praktikum Steuerung Technische Entwicklung | Intern Steering Technical Development Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2904117)
-- **Cadillac Formula 1 Team** — [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
+- **Haas F1 Team** — [Indirect Buyer](https://haasf1team.bamboohr.com/careers/956) — Banbury, Oxfordshire
 
 ## All Current Matches
 
@@ -43,3 +41,6 @@ Tap any role below to open the employer's application page.
 
 - [Financial Regulations Analyst](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1175) — Concord, NC, US
 - [Procurement Buyer Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1349) — Concord, NC, US
+### Haas F1 Team
+
+- [Indirect Buyer](https://haasf1team.bamboohr.com/careers/956) — Banbury, Oxfordshire
