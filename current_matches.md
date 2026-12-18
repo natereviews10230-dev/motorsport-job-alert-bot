@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **16**
+Current matches: **15**
 
 Tap any role below to open the employer's application page.
 
@@ -12,9 +12,6 @@ Tap any role below to open the employer's application page.
 ### Aston Martin F1 Team
 
 - [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
-### Atlassian Williams F1 Team
-
-- [Cost Engineer](https://careers.williamsf1.com/job/cost-engineer-in-grove-wantage-jid-774) — Grove, Wantage, UK
 ### Audi Formula Racing GmbH
 
 - [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
