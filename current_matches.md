@@ -4,6 +4,10 @@ Current matches: **15**
 
 Tap any role below to open the employer's application page.
 
+## New This Run
+
+- **BWT Alpine Formula One Team** — [Junior Buyer - Indirect](https://alliancewd.wd3.myworkdayjobs.com/alpine-racing-careers/job/Enstone/Junior-Buyer---Indirect_JOBREQ_50292178)
+
 ## All Current Matches
 
 ### Andretti Global
@@ -21,10 +25,12 @@ Tap any role below to open the employer's application page.
 
 - [Car Cost Controller](https://audif1.jobs.personio.com/job/2919350?display=en) — Hinwil Switzerland
 - [Project Buyer](https://audif1.jobs.personio.com/job/2920600?display=en) — Hinwil Switzerland
+### BWT Alpine Formula One Team
+
+- [Junior Buyer - Indirect](https://alliancewd.wd3.myworkdayjobs.com/alpine-racing-careers/job/Enstone/Junior-Buyer---Indirect_JOBREQ_50292178)
 ### Cadillac Formula 1 Team
 
 - [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
-- [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
 ### Ford Racing
 
 - [Ford Racing Buyer, Supply Chain Programs](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74368) — Dearborn, MI, United States
