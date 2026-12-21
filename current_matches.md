@@ -1,12 +1,13 @@
 # Motorsport Job Dashboard
 
-Current matches: **16**
+Current matches: **18**
 
 Tap any role below to open the employer's application page.
 
 ## New This Run
 
-- **Visa Cash App Racing Bulls F1 Team** — [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168175628-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
+- **Cadillac Formula 1 Team** — [Assistant Financial Controller](https://apply.workable.com/j/E6BFEDA213) — Silverstone
+- **Visa Cash App Racing Bulls F1 Team** — [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168277389-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
 
 ## All Current Matches
 
@@ -28,6 +29,8 @@ Tap any role below to open the employer's application page.
 ### Cadillac Formula 1 Team
 
 - [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
+- [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
+- [Assistant Financial Controller](https://apply.workable.com/j/E6BFEDA213) — Silverstone
 ### Ford Racing
 
 - [Ford Racing Buyer, Supply Chain Programs](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74368) — Dearborn, MI, United States
@@ -45,4 +48,4 @@ Tap any role below to open the employer's application page.
 - [Technical Buyer (12-Month Fixed Term Contract)](https://www.mercedesamgf1.com/careers/vacancies/862)
 ### Visa Cash App Racing Bulls F1 Team
 
-- [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168175628-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
+- [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168277389-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
