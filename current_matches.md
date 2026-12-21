@@ -1,8 +1,12 @@
 # Motorsport Job Dashboard
 
-Current matches: **14**
+Current matches: **16**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Visa Cash App Racing Bulls F1 Team** — [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168175628-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
 
 ## All Current Matches
 
@@ -36,3 +40,9 @@ Tap any role below to open the employer's application page.
 ### Haas F1 Team
 
 - [Indirect Buyer](https://haasf1team.bamboohr.com/careers/956) — Banbury, Oxfordshire
+### Mercedes-AMG PETRONAS Formula One Team
+
+- [Technical Buyer (12-Month Fixed Term Contract)](https://www.mercedesamgf1.com/careers/vacancies/862)
+### Visa Cash App Racing Bulls F1 Team
+
+- [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168175628-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
