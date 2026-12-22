@@ -4,10 +4,6 @@ Current matches: **18**
 
 Tap any role below to open the employer's application page.
 
-## New This Run
-
-- **Cadillac Formula 1 Team** — [Finance Analyst](https://apply.workable.com/j/A96A5C6273) — Indianapolis
-
 ## All Current Matches
 
 ### Andretti Global
