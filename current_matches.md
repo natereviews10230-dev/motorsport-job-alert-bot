@@ -1,6 +1,6 @@
 # Motorsport Job Dashboard
 
-Current matches: **18**
+Current matches: **17**
 
 Tap any role below to open the employer's application page.
 
@@ -15,7 +15,6 @@ Tap any role below to open the employer's application page.
 ### Audi Formula Racing GmbH
 
 - [Praktikum Accounting Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2369506)
-- [Praktikum Power Unit Financial Regulations – Reporting und Compliance Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2659283)
 - [Praktikum Steuerung Technische Entwicklung | Intern Steering Technical Development Neuburg an der Donau Vollzeit Praktikum/Werkstudium](https://audi-formula-racing-students.jobs.personio.de/job/2904117)
 ### Audi Revolut F1 Team
 
