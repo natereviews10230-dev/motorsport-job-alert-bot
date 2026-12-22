@@ -1,8 +1,12 @@
 # Motorsport Job Dashboard
 
-Current matches: **17**
+Current matches: **18**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Cadillac Formula 1 Team** — [Finance Analyst](https://apply.workable.com/j/A96A5C6273) — Indianapolis
 
 ## All Current Matches
 
@@ -25,6 +29,7 @@ Tap any role below to open the employer's application page.
 - [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
 - [Accounts Payable Assistant](https://apply.workable.com/j/96F39311A2) — Silverstone
 - [Assistant Financial Controller](https://apply.workable.com/j/E6BFEDA213) — Silverstone
+- [Finance Analyst](https://apply.workable.com/j/A96A5C6273) — Indianapolis
 ### Ford Racing
 
 - [Ford Racing Buyer, Supply Chain Programs](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74368) — Dearborn, MI, United States
