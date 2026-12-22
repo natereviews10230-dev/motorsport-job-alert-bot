@@ -4,11 +4,6 @@ Current matches: **18**
 
 Tap any role below to open the employer's application page.
 
-## New This Run
-
-- **Cadillac Formula 1 Team** — [Assistant Financial Controller](https://apply.workable.com/j/E6BFEDA213) — Silverstone
-- **Visa Cash App Racing Bulls F1 Team** — [VCARB F1 Team - Accountant](https://jobs.smartrecruiters.com/RedBull/744000168277389-vcarb-f1-team-accountant) — Faenza, Emilia-Romagna, it
-
 ## All Current Matches
 
 ### Andretti Global
