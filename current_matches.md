@@ -1,8 +1,12 @@
 # Motorsport Job Dashboard
 
-Current matches: **18**
+Current matches: **19**
 
 Tap any role below to open the employer's application page.
+
+## New This Run
+
+- **Aston Martin F1 Team** — [Assistant Finance Business Partner - Operations](https://astonmartinf1.pinpointhq.com/en/postings/ce51e6c2-c815-4533-8af3-298c65572fdc) — Silverstone
 
 ## All Current Matches
 
@@ -11,6 +15,7 @@ Tap any role below to open the employer's application page.
 - [Sr. Accounting Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=0cd8d571-b188-4747-961c-0d6e1ee17b28&lang=en_US&selectedMenuKey=CareerCenter&type=JS)
 ### Aston Martin F1 Team
 
+- [Assistant Finance Business Partner - Operations](https://astonmartinf1.pinpointhq.com/en/postings/ce51e6c2-c815-4533-8af3-298c65572fdc) — Silverstone
 - [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
 ### Audi Formula Racing GmbH
 
