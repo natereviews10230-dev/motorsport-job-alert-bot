@@ -4,13 +4,6 @@ Current matches: **25**
 
 Tap any role below to open the employer's application page.
 
-## New This Run
-
-- **Aston Martin F1 Team** — [Finance Business Partner - Car Manufacturing](https://astonmartinf1.pinpointhq.com/en/postings/11f59002-0a17-4825-8500-744d32043d9d) — Silverstone
-- **Aston Martin F1 Team** — [Finance Business Partner - Inventory](https://astonmartinf1.pinpointhq.com/en/postings/9a93dd5d-9b12-4d9a-9dc6-36b1af284e2b) — Silverstone
-- **Aston Martin F1 Team** — [Head of Finance Business Partnering - Operations](https://astonmartinf1.pinpointhq.com/en/postings/2e35de94-60d1-4c25-9e9d-8b72e3fa06c9) — Silverstone
-- **Aston Martin F1 Team** — [Indirect Procurement Buyer - Support Functions](https://astonmartinf1.pinpointhq.com/en/postings/90fd5cda-b5a1-4bf4-b4a6-c22c75181596) — Silverstone
-
 ## All Current Matches
 
 ### Andretti Global
