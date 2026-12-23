@@ -1,12 +1,15 @@
 # Motorsport Job Dashboard
 
-Current matches: **19**
+Current matches: **25**
 
 Tap any role below to open the employer's application page.
 
 ## New This Run
 
-- **Aston Martin F1 Team** — [Assistant Finance Business Partner - Operations](https://astonmartinf1.pinpointhq.com/en/postings/ce51e6c2-c815-4533-8af3-298c65572fdc) — Silverstone
+- **Aston Martin F1 Team** — [Finance Business Partner - Car Manufacturing](https://astonmartinf1.pinpointhq.com/en/postings/11f59002-0a17-4825-8500-744d32043d9d) — Silverstone
+- **Aston Martin F1 Team** — [Finance Business Partner - Inventory](https://astonmartinf1.pinpointhq.com/en/postings/9a93dd5d-9b12-4d9a-9dc6-36b1af284e2b) — Silverstone
+- **Aston Martin F1 Team** — [Head of Finance Business Partnering - Operations](https://astonmartinf1.pinpointhq.com/en/postings/2e35de94-60d1-4c25-9e9d-8b72e3fa06c9) — Silverstone
+- **Aston Martin F1 Team** — [Indirect Procurement Buyer - Support Functions](https://astonmartinf1.pinpointhq.com/en/postings/90fd5cda-b5a1-4bf4-b4a6-c22c75181596) — Silverstone
 
 ## All Current Matches
 
@@ -16,6 +19,11 @@ Tap any role below to open the employer's application page.
 ### Aston Martin F1 Team
 
 - [Assistant Finance Business Partner - Operations](https://astonmartinf1.pinpointhq.com/en/postings/ce51e6c2-c815-4533-8af3-298c65572fdc) — Silverstone
+- [Finance Business Partner - Car Manufacturing](https://astonmartinf1.pinpointhq.com/en/postings/11f59002-0a17-4825-8500-744d32043d9d) — Silverstone
+- [Finance Business Partner - Inventory](https://astonmartinf1.pinpointhq.com/en/postings/9a93dd5d-9b12-4d9a-9dc6-36b1af284e2b) — Silverstone
+- [Financial Accountant](https://astonmartinf1.pinpointhq.com/en/postings/a1b7b7a8-b722-4c6d-93e7-d47c4b8fb87c) — Silverstone
+- [Head of Finance Business Partnering - Operations](https://astonmartinf1.pinpointhq.com/en/postings/2e35de94-60d1-4c25-9e9d-8b72e3fa06c9) — Silverstone
+- [Indirect Procurement Buyer - Support Functions](https://astonmartinf1.pinpointhq.com/en/postings/90fd5cda-b5a1-4bf4-b4a6-c22c75181596) — Silverstone
 - [Technical Buyer Contractor - Aston Martin Performance Technologies](https://astonmartinf1.pinpointhq.com/en/postings/d2aa4ce5-6763-4445-a075-9ab0b83a94db) — Silverstone
 ### Audi Formula Racing GmbH
 
@@ -25,6 +33,9 @@ Tap any role below to open the employer's application page.
 
 - [Car Cost Controller](https://audif1.jobs.personio.com/job/2919350?display=en) — Hinwil Switzerland
 - [Project Buyer](https://audif1.jobs.personio.com/job/2920600?display=en) — Hinwil Switzerland
+### BWT Alpine Formula One Team
+
+- [Junior Buyer - Indirect](https://alliancewd.wd3.myworkdayjobs.com/alpine-racing-careers/job/Enstone/Junior-Buyer---Indirect_JOBREQ_50292178)
 ### Cadillac Formula 1 Team
 
 - [Accounts Payable Assistant](https://apply.workable.com/j/E832FA6D05) — Indianapolis
